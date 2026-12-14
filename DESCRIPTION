@@ -1,0 +1,31 @@
+Package: FSNBLR
+Type: Package
+Title: Fourier Series Nonparametric Binary Logistic Regression
+Version: 0.1.0
+Authors@R: person("Muhammad", "Zulfadhli", email = "muhammadzulfadhli23@gmail.com", role = c("aut", "cre"))
+Description: Implements multivariable Fourier series nonparametric binary
+    logistic regression ('FSNBLR') models with optional predictor standardization.
+    Provides functions for cosine Fourier basis expansion, exhaustive grid-search
+    selection of optimal oscillation parameters minimizing the Akaike Information
+    Criterion ('AIC'), maximum likelihood estimation via Newton-Raphson scoring or
+    iteratively reweighted least squares, conditional simultaneous Likelihood Ratio
+    and partial Wald hypothesis tests, asymptotic confidence intervals with
+    exponentiated basis multipliers, threshold-dependent classification diagnostics
+    with threshold-free ROC-AUC, and standard S3 methods including 'predict()'.
+Depends:
+    R (>= 4.0.0)
+Imports:
+    stats,
+    graphics,
+    grDevices,
+    ggplot2,
+    lmtest,
+    openxlsx,
+    rlang
+Suggests:
+    mgcv
+License: GPL-3
+Encoding: UTF-8
+URL: https://github.com/muhzulfadhli23/FSNBLR
+BugReports: https://github.com/muhzulfadhli23/FSNBLR/issues
+Config/roxygen2/version: 8.1.2
